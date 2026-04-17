@@ -354,9 +354,3 @@ The entire stack can be built and demoed at **$0**.
 | Voice call works but no plan saved | Vapi tool not wired to the assistant | Attach the `generate_program` function tool in the assistant's Tools tab and republish |
 | Gemini errors in Convex logs | `GEMINI_API_KEY` not set in Convex env | Run `npx convex env set GEMINI_API_KEY <key>` |
 | Env changes don't take effect | Next.js caches env on startup | Stop `npm run dev` with Ctrl+C and restart |
-
----
-
-## License
-
-See [LICENSE](LICENSE).
